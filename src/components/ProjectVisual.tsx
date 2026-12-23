@@ -161,7 +161,18 @@ export const ProjectVisual: React.FC<ProjectVisualProps> = ({ kind }) => {
       </div>
     );
   }
-
+  
+if (kind === 'deepfake') {
+  return (
+    <div className="relative h-full w-full overflow-hidden bg-[#080C17]">
+      <img
+        src="/images/deepfake-preview.png"
+        alt="Deepfake Detector Preview"
+        className="h-full w-full object-cover"
+      />
+    </div>
+  );
+}
   if (kind === 'placeholder') {
     return (
       <div className="relative flex h-full w-full items-center justify-center overflow-hidden bg-gradient-to-br from-[#080C17] via-[#0B1020] to-[#0D0B1D] p-5">

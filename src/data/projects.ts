@@ -1,4 +1,10 @@
-export type ProjectPreviewKind = 'resumeiq' | 'routemind' | 'scalein' | 'neobank' | 'placeholder';
+export type ProjectPreviewKind =
+  | 'resumeiq'
+  | 'routemind'
+  | 'scalein'
+  | 'neobank'
+  | 'placeholder'
+  | 'deepfake';
 
 export interface ProjectItem {
   id: string;
@@ -58,19 +64,31 @@ export const PROJECTS: ProjectItem[] = [
     statusLabel: 'Live · Original Repo',
     updatedLabel: '2026',
   },
-  {
-    id: 'coming-soon-1',
-    title: 'Coming Soon',
-    category: 'Upcoming Project',
-    summary:
-      'A new project slot reserved for upcoming work. Stay tuned — details, source code, and live links will be added here once released.',
-    highlights: [],
-    technologies: [],
-    preview: 'placeholder',
-    accent: 'violet',
-    statusLabel: 'In Progress',
-    isPlaceholder: true,
-  },
+ {
+  id: 'deepfake-detector',
+  title: 'Deepfake Detector',
+  category: 'Web App · AI Detection',
+  summary:
+    'An AI-powered platform designed to analyze digital images and identify potentially AI-generated or manipulated content, providing confidence scores to help verify image authenticity.',
+  highlights: [
+    'AI-powered deepfake image analysis',
+    'Confidence score for authenticity detection',
+    'Responsive interface with a modern user experience',
+  ],
+  technologies: [
+    'React',
+    'TypeScript',
+    'Vite',
+    'Tailwind CSS',
+    'shadcn/ui',
+  ],
+  repoUrl: 'https://github.com/ajaysreeramv-png/deepfake',
+  liveUrl: 'https://deepfake-nine-iota.vercel.app',
+  preview: 'deepfake',
+  accent: 'violet',
+  statusLabel: 'Live · Original Repo',
+  updatedLabel: '2026',
+},
   {
     id: 'coming-soon-2',
     title: 'Coming Soon',
