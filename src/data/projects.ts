@@ -4,7 +4,8 @@ export type ProjectPreviewKind =
   | 'scalein'
   | 'neobank'
   | 'placeholder'
-  | 'deepfake';
+  | 'deepfake'
+  | 'cineverse';
 
 export interface ProjectItem {
   id: string;
@@ -96,9 +97,9 @@ export const PROJECTS: ProjectItem[] = [
     technologies: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'TMDB API', 'React Router', 'TanStack Query'],
     repoUrl: 'https://github.com/ajaysreeramv-png/cineverse',
     liveUrl: 'https://cineverse-ruby-seven.vercel.app',
-    preview: 'placeholder',
+    preview: 'cineverse',
     accent: 'indigo',
-    statusLabel: 'Coming Soon',
+    statusLabel: 'Live · Original Repo',
     updatedLabel: '2026',
   },
 ];
