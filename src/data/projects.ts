@@ -23,9 +23,8 @@ export interface ProjectItem {
 }
 
 /**
- * Exactly FOUR project slots in a balanced 2x2 grid:
- * two live featured builds + two Coming Soon slots ready for future projects.
- * Update any slot in this single file to populate future projects.
+ * Exactly FOUR project slots in a balanced 2x2 grid.
+ * Update a slot here when a project is ready to be featured.
  */
 export const PROJECTS: ProjectItem[] = [
   {
@@ -64,42 +63,42 @@ export const PROJECTS: ProjectItem[] = [
     statusLabel: 'Live · Original Repo',
     updatedLabel: '2026',
   },
- {
-  id: 'deepfake-detector',
-  title: 'Deepfake Detector',
-  category: 'Web App · AI Detection',
-  summary:
-    'An AI-powered platform designed to analyze digital images and identify potentially AI-generated or manipulated content, providing confidence scores to help verify image authenticity.',
-  highlights: [
-    'AI-powered deepfake image analysis',
-    'Confidence score for authenticity detection',
-    'Responsive interface with a modern user experience',
-  ],
-  technologies: [
-    'React',
-    'TypeScript',
-    'Vite',
-    'Tailwind CSS',
-    'shadcn/ui',
-  ],
-  repoUrl: 'https://github.com/ajaysreeramv-png/deepfake',
-  liveUrl: 'https://deepfake-nine-iota.vercel.app',
-  preview: 'deepfake',
-  accent: 'violet',
-  statusLabel: 'Live · Original Repo',
-  updatedLabel: '2026',
-},
   {
-    id: 'coming-soon-2',
-    title: 'Coming Soon',
-    category: 'Future Release',
+    id: 'deepfake-detector',
+    title: 'Deepfake Detector',
+    category: 'Web App · AI Detection',
     summary:
-      'Reserved space for a future software build. More projects are currently being planned and engineered.',
-    highlights: [],
-    technologies: [],
+      'An AI-powered platform designed to analyze digital images and identify potentially AI-generated or manipulated content, providing confidence scores to help verify image authenticity.',
+    highlights: [
+      'AI-powered deepfake image analysis',
+      'Confidence score for authenticity detection',
+      'Responsive interface with a modern user experience',
+    ],
+    technologies: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'shadcn/ui'],
+    repoUrl: 'https://github.com/ajaysreeramv-png/deepfake',
+    liveUrl: 'https://deepfake-nine-iota.vercel.app',
+    preview: 'deepfake',
+    accent: 'violet',
+    statusLabel: 'Live · Original Repo',
+    updatedLabel: '2026',
+  },
+  {
+    id: 'cineverse',
+    title: 'CineVerse — Movie Discovery Platform',
+    category: 'Web App · Entertainment',
+    summary:
+      'A movie discovery experience powered by the TMDB API. Explore movies, search titles, view detailed movie information, and organize favorites and watchlists.',
+    highlights: [
+      'TMDB API integration for movie discovery and details',
+      'Search, favorites, and personal watchlist features',
+      'Animated, responsive interface built with React',
+    ],
+    technologies: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'TMDB API', 'React Router', 'TanStack Query'],
+    repoUrl: 'https://github.com/ajaysreeramv-png/cineverse',
+    liveUrl: 'https://cineverse-ruby-seven.vercel.app',
     preview: 'placeholder',
     accent: 'indigo',
     statusLabel: 'Coming Soon',
-    isPlaceholder: true,
+    updatedLabel: '2026',
   },
 ];
