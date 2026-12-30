@@ -215,9 +215,9 @@ export const Projects: React.FC = () => {
           </motion.a>
         </div>
 
-        {/* Exactly four project cards in a balanced 2x2 grid */}
+        {/* Display every configured project card in a balanced responsive grid */}
         <div className="mt-14 grid gap-6 md:grid-cols-2">
-          {PROJECTS.slice(0, 4).map((project, index) => (
+          {PROJECTS.map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}
         </div>
